@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact",
+    "cart": "Cart"
+  },
+  "hero": {
+    "title": "Minimalist Aesthetics, Quality Life",
+    "subtitle": "We are committed to bringing you the finest product designs, each piece carefully crafted",
+    "cta": "Explore Products"
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Curated Collection",
+    "addToCart": "Add to Cart",
+    "viewDetails": "View Details",
+    "category": "Category",
+    "price": "Price"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "total": "Total",
+    "checkout": "Checkout",
+    "remove": "Remove",
+    "quantity": "Quantity"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "backToCart": "Back to Cart",
+    "shippingInfo": "Shipping Information",
+    "paymentInfo": "Payment Information",
+    "placeOrder": "Place Order",
+    "success": "Order placed successfully!",
+    "orderNumber": "Order Number"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "close": "Close",
+    "currency": "$"
+  }
+}
